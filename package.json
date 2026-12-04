@@ -19,8 +19,8 @@
     "@eslint/js": "^10.0.1",
     "@google/clasp": "^3.4.1",
     "@types/google-apps-script": "2.0.16",
-    "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
     "prettier": "^3.10.1",
     "typescript": "^6.0.3",
     "typescript-eslint": "8.74.0"
