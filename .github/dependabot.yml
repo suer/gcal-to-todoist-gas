@@ -15,7 +15,7 @@ updates:
           - "prettier"
           - "typescript-eslint"
     cooldown:
-      default-days: 1
+      default-days: 3
 
   - package-ecosystem: "github-actions"
     directory: "/"
@@ -24,4 +24,4 @@ updates:
       timezone: "Asia/Tokyo"
       day: "friday"
     cooldown:
-      default-days: 1
+      default-days: 3
