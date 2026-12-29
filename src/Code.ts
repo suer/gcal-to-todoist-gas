@@ -132,7 +132,7 @@ function postToTodoist_(
   return true;
 }
 
-/* eslint-disable-next-line @typescript-eslint/no-unused-vars */
+/* oxlint-disable-next-line no-unused-vars */
 function main(): void {
   if (!calendarId) {
     throw new Error('CALENDAR_ID is not set');

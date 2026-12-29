@@ -7,13 +7,10 @@ updates:
       timezone: "Asia/Tokyo"
       day: "friday"
     groups:
-      eslint:
+      lint:
         patterns:
-          - "@eslint/*"
-          - "eslint"
-          - "eslint-*"
+          - "oxlint"
           - "prettier"
-          - "typescript-eslint"
     cooldown:
       default-days: 3
 
