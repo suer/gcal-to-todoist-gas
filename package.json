@@ -24,5 +24,8 @@
   },
   "prettier": {
     "singleQuote": true
+  },
+  "overrides": {
+    "gaxios": "^7.3.1"
   }
 }
